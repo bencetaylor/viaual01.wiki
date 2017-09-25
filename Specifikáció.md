@@ -25,6 +25,7 @@
 * a felhasználók képesek csoportok közt keresni
 * a felhasználók képesek csoportokba felvételt kérni
 * a tulajok vissza tudják igazolni a felvételkéréseket
+* ? egy felhasználó több csoport tagja is lehet
 * ? a tulajok fel tudnak venni kérés nélkül is felhasználókat
 
 ## Jelzés részletek
