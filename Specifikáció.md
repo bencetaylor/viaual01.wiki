@@ -13,9 +13,9 @@
 
 * a felhasználók képesek fiókot létrehozni a weboldalon
 * a felhasználók képesek fiókot törölni
-* ? jelszó reset
-* ? fiók adatok megváltoztatása
-* ? oauth 3rdparty login
+* jelszó reset
+* fiók adatok megváltoztatása
+* oauth 3rdparty login
 
 ## Csoportok részletek
 
@@ -30,7 +30,7 @@
 
 ## Jelzés részletek
 
-* a csoport-tag felhasználók képesek jelezni, hogy ráérnek enni
+* a csoport-tag felhasználók képesek jelezni, hogy ráérnek enni vagy kihagyják az ebédet
 * a csoport-tag felhasználók képesek ellenőrizni a tagok "ráérnek enni" állapotát
 * a csoport-tag felhasználók értesítést kapnak, ha minden tag jelezte, hogy ráér enni
 * a csoport-tag felhasználók "ráérek enni" állapota alaphelyzetbe áll az értesítés után
