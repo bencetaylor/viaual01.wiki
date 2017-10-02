@@ -2,9 +2,9 @@
 
 ## Fő funkciók
 
-* user regisztráció / login /use 3rdparty login?
+* user regisztráció / login /use 3rdparty login
 * csoportok létrehozása / csoportba belépés és csoportból kilépés
-* csoportokon belül mindenki jelezheti, hogy ő innentől már ráér enni
+* csoportokon belül mindenki jelezheti, hogy ő innentől már ráér enni vagy kihagyja
   * amikor mindenki jelezte ezt
     * a csoport minden tagja valamilyen formában értesítést kap, hogy indulhatnak
     * a tagok "ráérek enni" flag-je visszaáll alapállapotba
@@ -24,13 +24,14 @@
 * a csoportlétrehozó (továbbiakban tulaj) tud csoportot törölni
 * a felhasználók képesek csoportok közt keresni
 * a felhasználók képesek csoportokba felvételt kérni
-* a tulajok vissza tudják igazolni a felvételkéréseket
-* ? egy felhasználó több csoport tagja is lehet
-* ? a tulajok fel tudnak venni kérés nélkül is felhasználókat
+* a csoporttagok vissza tudják igazolni a felvételkéréseket
+* a tulajok adhatnak notifucationt függetlenül a visszajelzésektől
+* egy felhasználó több csoport tagja is lehet
+* a tulajok fel tudnak venni kérés nélkül is felhasználókat
 
 ## Jelzés részletek
 
 * a csoport-tag felhasználók képesek jelezni, hogy ráérnek enni vagy kihagyják az ebédet
 * a csoport-tag felhasználók képesek ellenőrizni a tagok "ráérnek enni" állapotát
-* a csoport-tag felhasználók értesítést kapnak, ha minden tag jelezte, hogy ráér enni
+* a csoport-tag felhasználók értesítést kapnak, ha minden tag jelezte, hogy ráér enni (csak azok akik pozitív visszajelzést adtak)
 * a csoport-tag felhasználók "ráérek enni" állapota alaphelyzetbe áll az értesítés után
