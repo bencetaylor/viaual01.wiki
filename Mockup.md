@@ -2,7 +2,7 @@
 
 Kezdőlapként a bejelentkezés képernyő jelenik meg:
 
-[e](https://www.mockupworld.co/wp-content/uploads/edd/2017/05/free-iphone-display-black-mockup.jpg)
+[[https://www.mockupworld.co/wp-content/uploads/edd/2017/05/free-iphone-display-black-mockup.jpg]]
 <img src="viaual01/Mockups/PersonalMenu.png" width="160">
 
 Itt az email cím és jelszó megadása után bejelentkezhet a felhasználó.
