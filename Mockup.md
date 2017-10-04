@@ -2,7 +2,7 @@
 
 Kezdőlapként a bejelentkezés képernyő jelenik meg:
 
-<img src="./Mockups/Login.png" width="160">
+<img src="viaual01/Mockups/PersonalMenu.png" width="160">
 
 Itt az email cím és jelszó megadása után bejelentkezhet a felhasználó.
 Ha elfelejtette a jelszavát, újat kérhet,
