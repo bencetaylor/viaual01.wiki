@@ -2,7 +2,7 @@
 
 Kezdőlapként a bejelentkezés képernyő jelenik meg:
 
-[[viaual01/Mockups/PersonalMenu.png]]
+[[https://github.com/tomzorz/viaual01/blob/master/Mockups/PersonalMenu.png]]
 
 Itt az email cím és jelszó megadása után bejelentkezhet a felhasználó.
 Ha elfelejtette a jelszavát, újat kérhet,
